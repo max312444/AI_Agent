@@ -1,0 +1,42 @@
+[
+  {
+    "id": "66c5d855",
+    "title": "Sony 설명회",
+    "date": "2026-04-09",
+    "time_start": "10:00",
+    "time_end": "12:00",
+    "category": "설명회",
+    "memo": "",
+    "created_at": "2026-04-08T22:13:19.144112"
+  },
+  {
+    "id": "59bdcca7",
+    "title": "k-move 수업",
+    "date": "2026-04-07",
+    "time_start": "11:00",
+    "time_end": "13:00",
+    "category": "수업",
+    "memo": "",
+    "created_at": "2026-04-08T22:15:05.211118"
+  },
+  {
+    "id": "9dad7d5b",
+    "title": "k-move 수업",
+    "date": "2026-04-10",
+    "time_start": "11:00",
+    "time_end": "13:00",
+    "category": "수업",
+    "memo": "",
+    "created_at": "2026-04-08T22:15:05.214225"
+  },
+  {
+    "id": "9e2592d5",
+    "title": "k-move 수업",
+    "date": "2026-04-11",
+    "time_start": "11:00",
+    "time_end": "13:00",
+    "category": "수업",
+    "memo": "",
+    "created_at": "2026-04-08T22:15:05.215540"
+  }
+]

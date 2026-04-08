@@ -1,0 +1,220 @@
+:root {
+    --accent: #4a90d9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f0f2f5;
+    color: #333;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 760px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* 헤더 */
+header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 0.3rem;
+}
+
+/* 페르소나 선택 */
+.persona-selector {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.persona-btn {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 1rem 0.75rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.persona-btn:hover {
+    border-color: #bbb;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.persona-btn.active {
+    border-color: var(--active-color, var(--accent));
+    background: #f0f7ff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.persona-icon {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.persona-btn strong {
+    font-size: 0.9rem;
+    color: #222;
+}
+
+.persona-desc {
+    font-size: 0.75rem;
+    color: #999;
+    text-align: center;
+}
+
+/* 채팅 영역 */
+.chat-area {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    height: 440px;
+    overflow-y: auto;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    scroll-behavior: smooth;
+}
+
+.system-msg {
+    text-align: center;
+    color: #aaa;
+    font-size: 0.85rem;
+    padding: 1.5rem 1rem;
+}
+
+/* 메시지 */
+.message {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+    max-width: 85%;
+}
+
+.message.user {
+    align-self: flex-end;
+    align-items: flex-end;
+    margin-left: auto;
+}
+
+.message.assistant {
+    align-self: flex-start;
+    align-items: flex-start;
+}
+
+.message .role {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #999;
+    margin-bottom: 0.25rem;
+    padding: 0 0.25rem;
+}
+
+.message .text {
+    display: inline-block;
+    padding: 0.6rem 0.9rem;
+    border-radius: 12px;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.message.user .text {
+    background: var(--accent);
+    color: #fff;
+    border-bottom-right-radius: 4px;
+}
+
+.message.assistant .text {
+    background: #f3f4f6;
+    color: #222;
+    border-bottom-left-radius: 4px;
+}
+
+/* 입력 영역 */
+.input-area {
+    display: flex;
+    gap: 0.5rem;
+}
+
+#user-input {
+    flex: 1;
+    padding: 0.7rem 1rem;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+    background: #fff;
+}
+
+#user-input:focus {
+    border-color: var(--accent);
+}
+
+#send-btn, #reset-btn {
+    padding: 0.7rem 1.1rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s, opacity 0.2s;
+}
+
+#send-btn {
+    background: var(--accent);
+    color: #fff;
+}
+
+#send-btn:hover:not(:disabled) {
+    filter: brightness(0.9);
+}
+
+#reset-btn {
+    background: #ececec;
+    color: #555;
+}
+
+#reset-btn:hover:not(:disabled) {
+    background: #ddd;
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* 토큰 정보 */
+.token-info {
+    text-align: right;
+    font-size: 0.78rem;
+    color: #bbb;
+    margin-top: 0.4rem;
+    min-height: 1.1em;
+}
